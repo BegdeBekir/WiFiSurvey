@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wifisurvey"
+version = "1.0.0"
+description = "Listen with a monitor-mode adapter (or read a pcap) and get the full wireless inventory: every access point on 2.4, 5 and 6 GHz with its generation (Wi-Fi 4 to Wi-Fi 7), security, PMF, WPS, roaming features, vendor, signal and clients. Never transmits."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "wifi", "wireless", "802.11", "wpa2", "wpa3", "monitor-mode", "pcap", "wifi-survey", "802.11ax", "802.11be", "6ghz"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/WiFiSurvey"
+Issues = "https://github.com/BegdeBekir/WiFiSurvey/issues"
+
+[project.scripts]
+wifisurvey = "wifisurvey.cli:main"
+
+[tool.setuptools]
+packages = ["wifisurvey"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
