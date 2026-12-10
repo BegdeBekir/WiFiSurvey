@@ -4,6 +4,10 @@
 
 **Listen with a monitor-mode adapter (or read a pcap) and get the full wireless inventory: every access point on 2.4, 5 and 6 GHz with its generation (Wi-Fi 4 to Wi-Fi 7), security, PMF, WPS, roaming features, vendor, signal and clients. Never transmits.**
 
+![WiFiSurvey — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 The first step of a wireless assessment is the map: which networks exist, where, and how they are built. WiFiSurvey
 hops the 2.4, 5 and 6 GHz channels and turns every beacon and probe response into one row per access point:
 
